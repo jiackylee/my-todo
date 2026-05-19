@@ -3,33 +3,27 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>待办清单</title>
+  <title>营销总监日报</title>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <main class="card">
-    <header class="card-header">
-      <h1>待办清单</h1>
-      <p class="subtitle">专注当下，逐一完成</p>
+  <main class="dashboard">
+    <header class="dashboard-header">
+      <h1>营销总监日报</h1>
+      <p class="meta">
+        <span id="today-date"></span>
+        <span class="divider">·</span>
+        <span>今日完成 <strong id="total-counter">0 / 0</strong></span>
+      </p>
+      <div class="progress-bar">
+        <div id="progress-fill" class="progress-fill"></div>
+      </div>
     </header>
 
-    <form id="task-form" class="task-form" autocomplete="off">
-      <input
-        id="task-input"
-        type="text"
-        placeholder="添加一个新任务…"
-        aria-label="输入新任务"
-        maxlength="200"
-      />
-      <button type="submit" aria-label="添加任务">添加</button>
-    </form>
+    <div id="groups"></div>
 
-    <ul id="task-list" class="task-list" aria-live="polite"></ul>
-
-    <p id="empty-state" class="empty-state" hidden>暂无任务，开始添加吧 ✨</p>
-
-    <footer class="card-footer">
-      还剩 <span id="counter">0</span> 个未完成
+    <footer class="dashboard-footer">
+      每日凌晨自动重置 · 数据保存在本机浏览器
     </footer>
   </main>
 
