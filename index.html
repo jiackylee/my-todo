@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>待办清单</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="card">
+    <header class="card-header">
+      <h1>待办清单</h1>
+      <p class="subtitle">专注当下，逐一完成</p>
+    </header>
+
+    <form id="task-form" class="task-form" autocomplete="off">
+      <input
+        id="task-input"
+        type="text"
+        placeholder="添加一个新任务…"
+        aria-label="输入新任务"
+        maxlength="200"
+      />
+      <button type="submit" aria-label="添加任务">添加</button>
+    </form>
+
+    <ul id="task-list" class="task-list" aria-live="polite"></ul>
+
+    <p id="empty-state" class="empty-state" hidden>暂无任务，开始添加吧 ✨</p>
+
+    <footer class="card-footer">
+      还剩 <span id="counter">0</span> 个未完成
+    </footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
